@@ -1,0 +1,344 @@
+/*
+  style.css for my portfolio page.
+
+  The whole page uses only two colours: dark blue and white.
+
+  What is inside:
+  1. Basics (colours, text, links)
+  2. Top bar
+  3. Dark blue parts (intro, Work, Contact)
+  4. Intro
+  5. Sections (title on the left, words on the right)
+  6. Projects
+  7. Work and skills
+  8. Contact and footer (centered)
+  9. Phone sizes
+*/
+
+
+/* 1. Basics */
+
+* {
+  box-sizing: border-box;
+}
+
+/* My two colours are here. Change them here and the whole page changes. */
+:root {
+  --blue: #0d1b4c;    /* dark blue */
+  --white: #ffffff;   /* white */
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Karla", Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--blue);
+  background: var(--white);
+}
+
+h1, h2, h3 {
+  margin: 0 0 12px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+p {
+  margin: 0 0 14px;
+}
+
+a {
+  color: var(--blue);
+}
+
+/* This box keeps the content in the middle of the screen */
+.wrap {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+
+/* 2. Top bar */
+
+.top .wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+.name {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--blue);
+  text-decoration: none;
+}
+
+.top nav a {
+  margin-left: 20px;
+  color: var(--blue);
+  text-decoration: none;
+}
+
+.top nav a:hover {
+  text-decoration: underline;
+}
+
+
+/* 3. Dark blue parts: white words on a dark blue background */
+
+.dark {
+  background: var(--blue);
+  color: var(--white);
+}
+
+.dark a {
+  color: var(--white);
+}
+
+
+/* 4. Intro */
+
+.hero {
+  padding: 80px 0;
+}
+
+.hero .wrap {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+}
+
+.hero-text {
+  flex: 1;
+  max-width: 760px;
+}
+
+.hero h1 {
+  margin-bottom: 20px;
+  font-size: 3.5rem;
+}
+
+.hero .big {
+  font-size: 1.3rem;
+}
+
+/* Keeps a word like full-stack on one line */
+.nowrap {
+  white-space: nowrap;
+}
+
+/* Buttons: white lines. On hover the colours swap. */
+.buttons {
+  margin: 28px 0;
+}
+
+.button {
+  display: inline-block;
+  margin: 0 10px 10px 0;
+  padding: 10px 20px;
+  border: 2px solid var(--white);
+  border-radius: 4px;
+  color: var(--white);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.button.solid {
+  background: var(--white);
+  color: var(--blue);
+}
+
+.button:hover {
+  background: var(--white);
+  color: var(--blue);
+}
+
+.button.solid:hover {
+  background: var(--blue);
+  color: var(--white);
+}
+
+.now {
+  padding-left: 14px;
+  border-left: 4px solid var(--white);
+}
+
+/* The photo. It only shows if you add it in index.html */
+.me {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border: 4px solid var(--white);
+}
+
+
+/* 5. Sections */
+
+.section {
+  padding: 64px 0;
+  border-top: 1px solid var(--blue);
+}
+
+.section .wrap {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 48px;
+}
+
+.section h2 {
+  font-size: 1.8rem;
+}
+
+/* Lets long words and links wrap instead of pushing the page wider */
+.content {
+  min-width: 0;
+}
+
+
+/* 6. Projects */
+
+.project {
+  margin-bottom: 28px;
+  padding: 24px 28px 10px;
+  background: var(--white);
+  border: 2px solid var(--blue);
+  border-top-width: 8px;
+}
+
+.project h3 {
+  margin-bottom: 4px;
+  font-size: 1.5rem;
+}
+
+.meta,
+.note {
+  font-size: 0.95rem;
+}
+
+.made {
+  margin-top: 6px;
+}
+
+.small-title {
+  margin: 40px 0 12px;
+  font-size: 1.3rem;
+}
+
+.more {
+  margin: 0;
+  padding-left: 22px;
+}
+
+.more li {
+  margin-bottom: 6px;
+}
+
+
+/* 7. Work and skills */
+
+.job {
+  margin-bottom: 28px;
+}
+
+.job h3 {
+  margin-bottom: 2px;
+  font-size: 1.25rem;
+}
+
+.skills {
+  margin: 0;
+}
+
+.skills dt {
+  margin-top: 16px;
+  font-weight: 700;
+}
+
+.skills dt:first-child {
+  margin-top: 0;
+}
+
+.skills dd {
+  margin: 0;
+}
+
+
+/* 8. Contact and footer (everything here is in the middle) */
+
+.contact .wrap {
+  display: block;
+  text-align: center;
+}
+
+.contact-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.contact-list li {
+  margin-bottom: 10px;
+}
+
+.footer {
+  padding: 18px 0;
+  border-top: 1px solid var(--white);
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+.footer p {
+  margin: 0;
+}
+
+
+/* 9. Phone sizes */
+
+@media (max-width: 700px) {
+  body {
+    font-size: 17px;
+  }
+
+  .top .wrap {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .top nav a {
+    margin: 0 12px 0 0;
+  }
+
+  .hero {
+    padding: 48px 0;
+  }
+
+  .hero .wrap {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero h1 {
+    font-size: 2.6rem;
+  }
+
+  .section {
+    padding: 44px 0;
+  }
+
+  .section .wrap {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .project {
+    padding: 20px 18px 6px;
+  }
+}

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kirsaan F - Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Kirsaan F, an MCA student who builds full-stack web and mobile apps.">
+
+  <!-- The font comes from Google Fonts. If it does not load, the page uses Arial. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karla:wght@400;700;800&amp;display=swap">
+
+  <!-- All the colours and sizes are in style.css. Keep index.html and style.css in the same folder. -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOP BAR: my name and the menu -->
+  <header class="top">
+    <div class="wrap">
+      <a class="name" href="#">Kirsaan F</a>
+      <nav>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- INTRO: the first thing people see -->
+    <section class="hero dark">
+      <div class="wrap">
+        <div class="hero-text">
+          <h1>Hi, I'm Kirsaan.</h1>
+          <p class="big">I'm an MCA student at PSG College of Technology in Coimbatore. I build <span class="nowrap">full-stack</span> web and mobile apps with React, Node.js, Python, Flutter and Android.</p>
+          <p>I led a team of 5 to make an Android app. My connector service has 291 automated tests and my campus grievance portal has over 140.</p>
+          <!-- TIP: you can add one or two lines here about what you enjoy building. Use your own words. -->
+
+          <p class="buttons">
+            <a class="button solid" href="mailto:kirsaanfakurudeen@gmail.com">Email me</a>
+            <a class="button" href="https://github.com/KirsaanFakurudeen">GitHub</a>
+            <a class="button" href="https://www.linkedin.com/in/kirsaan-fakurudeen-4818582a1">LinkedIn</a>
+          </p>
+
+          <p class="now"><b>Right now:</b> I'm a Frontend Development Intern (Online) at SpotKnack, building <span class="nowrap">QuickBite Campus</span>.</p>
+        </div>
+
+        <!-- MY PHOTO (optional): save a photo as photo.jpg in this folder, then delete the two comment marks around the next line. -->
+        <!--<img class="me" src="photo.jpg" alt="Photo of Kirsaan">-->
+      </div>
+    </section>
+
+    <!-- PROJECTS: each project is one box -->
+    <section class="section" id="projects">
+      <div class="wrap">
+        <h2>Projects</h2>
+
+        <div class="content">
+
+          <article class="project">
+            <h3>Long-Tail Destination Network</h3>
+            <p class="meta">Backend service, IncuBrix assessment</p>
+            <p>This service posts to forums and communities. Each forum is one row in a catalogue, so I don't write new code to add a forum. Every post goes through the same pipeline, which has idempotency keys (a retried request never posts twice), frequency caps and promotion and link rules.</p>
+            <p>I certified the connectors against real Lemmy and Ghost servers and one Dev.to account. A destination that fails certification is switched off. The service has 291 automated tests, 13 of 13 hard cases pass, and a 1,000-row CSV import runs in 1.7 seconds.</p>
+            <p class="made"><b>Made with:</b> Python, FastAPI, Docker, REST</p>
+            <p><a href="https://incubrix-longtail-connectors.onrender.com/docs">Live demo</a> (the first load can take up to a minute)</p>
+            <!-- Repo link: make the GitHub repository public first, then delete the comment marks around the next line. -->
+            <!--<p><a href="https://github.com/KirsaanFakurudeen/incubrix-longtail-connectors">Source code on GitHub</a></p>-->
+            <p class="note">I built this with AI-assisted development. I ran it, tested it and can explain the code.</p>
+          </article>
+
+          <article class="project">
+            <h3>Sarful Sea Foods Business Accounts App</h3>
+            <p class="meta">Android app for a family business, October 2026</p>
+            <p>This app replaces spreadsheet bookkeeping for 3 business lines. It tracks purchases, sales, expenses and the profit or loss of each load. It syncs in real time and works offline: entries upload when you are back online.</p>
+            <p>Firebase Authentication and Firestore security rules let only 2 named users see the data. I moved 237 old records from Google Sheets. Checking them showed mistakes in the spreadsheet, like losses recorded as profits and wrong totals, and these were fixed. The app has monthly and yearly reports with charts, search and Excel and PDF export.</p>
+            <p class="made"><b>Made with:</b> Java, Firebase, JavaScript</p>
+          </article>
+
+          <article class="project">
+            <h3>Campus Infrastructure Sustainability Reporter</h3>
+            <p class="meta">Grievance Portal, web app on the department intranet</p>
+            <p>People use this full-stack portal to report and track campus infrastructure problems. It has four types of users. They sign in with JWT authentication, passwords are hashed with bcrypt, the first login forces a password change, and each account has login rate limiting.</p>
+            <p>Each complaint gets an automatic priority and can be assigned to staff with a deadline. An hourly job checks for overdue complaints. There are in-portal notifications, email alerts (they switch off cleanly when no mail server is available) and an admin dashboard.</p>
+            <p>I wrote over 140 automated tests for the backend and the frontend. The portal runs as a Windows service and uses MongoDB Atlas.</p>
+            <p class="made"><b>Made with:</b> React, Node.js, Express, MongoDB Atlas</p>
+          </article>
+
+          <article class="project">
+            <h3>SEVA Livestock Health Android App</h3>
+            <p class="meta">Android app, Final Year Project</p>
+            <p>This app is for rural communities. It works offline, has Tamil and English voice search, and sends real-time alerts. I led a team of 5. I gave out the tasks, managed the timelines and delivered the final product.</p>
+            <p class="made"><b>Made with:</b> Android Studio, Java</p>
+          </article>
+
+          <article class="project">
+            <h3>QuickBite Campus</h3>
+            <p class="meta">Web app prototype, internship at SpotKnack</p>
+            <p>This is a canteen pre-ordering prototype that uses mock data. Students, canteen staff and admins each have their own screens. Orders move through states such as cancellation and no-show. I designed the UI in Figma.</p>
+            <p class="made"><b>Made with:</b> React (Vite), Figma</p>
+          </article>
+
+          <h3 class="small-title">Other projects</h3>
+          <ul class="more">
+            <li><b>NearHire:</b> a GPS job app (Flutter, Firebase)</li>
+            <li><b>AgriLane:</b> a farmer marketplace (PHP, SQL)</li>
+            <li><b>TickTrove:</b> an e-commerce site (.NET)</li>
+            <li><b>MedScheduler:</b> an appointments app (Android)</li>
+            <li><b>IoT Motion Detection</b></li>
+            <li><b>Proximity Alert:</b> a wireless sensor network that uses IR sensors</li>
+          </ul>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="wrap">
+        <h2>About me</h2>
+        <div class="content">
+          <p>I'm doing my Master of Computer Applications (MCA) at PSG College of Technology, Coimbatore, from 2025 to 2027. I finished my B.Sc. in Information Technology at Lady Doak College, Madurai, in 2025.</p>
+          <p>I build full-stack web and mobile apps. For the web I use React, Node.js, Express and MongoDB. For phones I use Android (Java), Flutter and Firebase. For backend services I use Python, FastAPI and Docker.</p>
+          <p>I also use pytest for testing and Figma for designing screens.</p>
+          <!-- TIP: you can add more technical details here, in your own words. -->
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section dark" id="work">
+      <div class="wrap">
+        <h2>Work</h2>
+        <div class="content">
+
+          <div class="job">
+            <h3>Frontend Development Intern (Online)</h3>
+            <p class="meta">SpotKnack (remote), August 2026 to now</p>
+            <p>I'm building QuickBite Campus, a canteen pre-ordering prototype in React (Vite).</p>
+          </div>
+
+          <div class="job">
+            <h3>Front-End Development Intern</h3>
+            <p class="meta">Sathra IT Services, Madurai, May 2024 (20 days)</p>
+            <p>I built the complete front end of a job portal website. It had 6 modules: homepage, job listings, freelance opportunities, membership plans, login and news updates. I also built reusable, responsive UI components and added JavaScript form validation.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="wrap">
+        <h2>Skills</h2>
+        <dl class="content skills">
+          <dt>Front-end and UI</dt>
+          <dd>HTML, CSS, JavaScript, responsive design, UI/UX design, React, Figma</dd>
+          <dt>Backend and data</dt>
+          <dd>Node.js, Express, MongoDB, PHP, .NET, SQL</dd>
+          <dt>Mobile and cloud</dt>
+          <dd>Flutter, Android Studio (Java), Firebase, AWS (from my Cloud Computing Laboratory coursework)</dd>
+          <dt>Languages and tools</dt>
+          <dd>Java, Python, C, FastAPI, Docker, pytest, GitHub, Blender, Inkscape, MS Office</dd>
+        </dl>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section dark contact" id="contact">
+      <div class="wrap">
+        <h2>Contact me</h2>
+        <div class="content">
+          <p>You can write to me by email, or find me on GitHub and LinkedIn.</p>
+          <ul class="contact-list">
+            <li><b>Email:</b> <a href="mailto:kirsaanfakurudeen@gmail.com">kirsaanfakurudeen@gmail.com</a></li>
+            <li><b>GitHub:</b> <a href="https://github.com/KirsaanFakurudeen">github.com/KirsaanFakurudeen</a></li>
+            <li><b>LinkedIn:</b> <a href="https://www.linkedin.com/in/kirsaan-fakurudeen-4818582a1">linkedin.com/in/kirsaan-fakurudeen-4818582a1</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer dark">
+    <div class="wrap">
+      <p>&copy; 2026 Kirsaan F. Made with HTML and CSS.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
